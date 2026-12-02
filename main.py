@@ -5,8 +5,9 @@ Pure Python standard library, deterministic, no input, no network.
 
 The line was picked by pairwise sim-judge duels (free DeepSeek model,
 judge brief verbatim from the kit): 12 variants brainstormed, finalist #3
-won 2-0 in both orders against two of the best other variants (#4 lift,
-#6 face recognition) and split 1-1 only against #1 (badge reader).
+has the best win rate, 4 wins of 6 games (swept #6 2-0, split 1-1 vs #1
+and vs #4); the only 2-0 sweep against #4 came from revision R3, which
+lost ground elsewhere. Sim judge is calibration only, not the real judge.
 """
 
 import os
